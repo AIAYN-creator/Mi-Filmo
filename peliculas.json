@@ -1,5 +1,19 @@
 [
   {
+    "id": "4cfc6364-4a9a-494c-bb59-0c41262fed23",
+    "titulo": "Bronca Navidad",
+    "director": "C. Young",
+    "tipo": "Película",
+    "valoracion": 3.5,
+    "etiquetas": [
+      "romcom",
+      "navidad",
+      "americanada"
+    ],
+    "review": "Pastelada total perfecta para la época del año, diálogos un poco flojos—en general—y el doblaje a veces daba repelus.\n\nLa historia en general es compacta y pese a la característica predictibilidad de este género, tiene un par de giros de guion muy guapos.\n\nlos actores son bien, y la banda sonora apropiada. Sin pena ni gloria, un final digno y un ambiente contemporáneo realista, menos cuando hablaba con chatgpt.",
+    "fechaVisionado": "2026-12-04"
+  },
+  {
     "id": "f7b04d36-8dc0-4063-a453-18b6a7747808",
     "titulo": "SINSAJO PARTE 2",
     "director": "Francis Lawrence",
